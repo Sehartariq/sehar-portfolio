@@ -1,6 +1,7 @@
 import StatusBar from "./components/StatusBar";
 import CursorGlow from "./components/CursorGlow";
-import FloatingPetals from "./components/FloatingPetals";
+import MapleBranches from "./components/MapleBranches";
+import FallingLeaves from "./components/FallingLeaves";
 import Fireflies from "./components/Fireflies";
 import LofiToggle from "./components/LofiToggle";
 import Hero from "./components/Hero";
@@ -22,7 +23,8 @@ export default function App() {
       <div className="bg-grid" />
       <div className="bg-noise" />
       <div className="crt-vignette" />
-      <FloatingPetals />
+      <MapleBranches />
+      <FallingLeaves />
       <Fireflies />
       <CursorGlow />
       <LofiToggle />

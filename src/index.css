@@ -27,6 +27,13 @@
 
   --cream-translucent: rgba(250, 243, 230, 0.82);
   --note-bg: #fff6d9;
+
+  /* autumn leaves, day mode only */
+  --leaf-rust: #b9603c;
+  --leaf-amber: #d9a441;
+  --leaf-copper: #cf8552;
+  --leaf-russet: #a5533f;
+  --bark: #8a6a4d;
 }
 
 * {
@@ -113,8 +120,8 @@ a {
   z-index: 0;
   pointer-events: none;
   background:
-    radial-gradient(ellipse 70% 45% at 15% 0%, rgba(124, 148, 115, 0.14), transparent 60%),
-    radial-gradient(ellipse 60% 40% at 100% 20%, rgba(217, 138, 138, 0.12), transparent 60%);
+    radial-gradient(ellipse 70% 45% at 15% 0%, rgba(217, 164, 65, 0.16), transparent 60%),
+    radial-gradient(ellipse 60% 40% at 100% 20%, rgba(193, 123, 86, 0.14), transparent 60%);
 }
 
 .font-display {

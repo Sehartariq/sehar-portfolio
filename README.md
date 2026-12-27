@@ -73,6 +73,8 @@ Add/remove objects in the `shelf` array — books, papers, films, anything.
 
 Already wired up — the 🌙/☀️ toggle in the nav bar switches themes and
 remembers the visitor's choice. Fireflies only appear in dark mode.
+Maple branches and falling leaves only appear in day mode
+(`MapleBranches.jsx`, `FallingLeaves.jsx`).
 
 ### Lofi background music
 
