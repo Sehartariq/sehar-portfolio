@@ -14,7 +14,12 @@
   --sky: #8fb3c7;
 
   --ink: #4a3f33;
-  --muted: #8a7c68;
+  --muted: #73664f;
+  --terracotta-ink: #a05c38;
+  --sky-ink: #46697d;
+  --btn: #5f7b57;
+  --btn-hover: #4f6b4b;
+  --on-btn: #fffef9;
 
   --font-display: "Fraunces", serif;
   --font-body: "Nunito", sans-serif;
@@ -59,6 +64,11 @@ body {
 
 a {
   color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--terracotta-ink);
+  outline-offset: 3px;
 }
 
 ::selection {
@@ -118,7 +128,7 @@ a {
 .eyebrow {
   font-family: var(--font-hand);
   font-size: 22px;
-  color: var(--terracotta);
+  color: var(--terracotta-ink);
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -128,7 +138,7 @@ a {
   font-family: var(--font-body);
   font-weight: 600;
   font-size: 12px;
-  padding: 6px 14px;
+  padding: 6px 12px;
   border-radius: 999px;
   border: 1.5px solid var(--border-soft);
   color: var(--sage-dark);
@@ -142,13 +152,6 @@ a {
   border-radius: 22px;
   position: relative;
   box-shadow: 0 10px 30px rgba(122, 96, 51, 0.08);
-}
-
-.text-gradient {
-  background: linear-gradient(90deg, var(--sage-dark), var(--terracotta) 60%, var(--gold));
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
 }
 
 /* wavy scalloped divider used between sections */
@@ -187,7 +190,7 @@ a {
   font-size: 14px;
   opacity: 0;
   transform: scale(0.5) rotate(-15deg);
-  transition: all 0.25s ease;
+  transition: opacity 0.25s ease, transform 0.25s ease;
   pointer-events: none;
 }
 
@@ -215,7 +218,12 @@ a {
   --sky: #9dc3d6;
 
   --ink: #f1e9d8;
-  --muted: #a89c86;
+  --muted: #b5a994;
+  --terracotta-ink: #e0996f;
+  --sky-ink: #9dc3d6;
+  --btn: #8fae82;
+  --btn-hover: #a9c99a;
+  --on-btn: #171622;
 
   --cream-translucent: rgba(23, 22, 34, 0.82);
   --note-bg: #2c2818;

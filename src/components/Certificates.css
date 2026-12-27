@@ -1,5 +1,5 @@
 .certificates {
-  padding: 40px 24px 90px;
+  padding: 56px 24px;
   max-width: 1080px;
   margin: 0 auto;
   position: relative;
@@ -9,7 +9,7 @@
 .cert-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
+  gap: 16px;
 }
 
 .cert-card {
@@ -46,7 +46,7 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 6px;
+  gap: 8px;
   color: var(--muted);
 }
 
@@ -55,18 +55,18 @@
 }
 
 .cert-placeholder p {
-  font-size: 11px;
+  font-size: 12px;
   margin: 0;
 }
 
 .cert-body {
-  padding: 16px 18px 20px;
+  padding: 16px 16px 20px;
 }
 
 .cert-title {
-  font-size: 14.5px;
+  font-size: 16px;
   font-weight: 600;
-  margin: 0 0 6px;
+  margin: 0 0 8px;
   color: var(--ink);
   line-height: 1.4;
 }

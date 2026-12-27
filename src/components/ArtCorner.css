@@ -1,6 +1,6 @@
 .art-corner {
-  padding: 40px 24px 90px;
-  max-width: 900px;
+  padding: 56px 24px;
+  max-width: 1080px;
   margin: 0 auto;
   position: relative;
   z-index: 5;
@@ -8,19 +8,19 @@
 
 .art-panel {
   display: grid;
-  grid-template-columns: 260px 1fr;
+  grid-template-columns: 320px 1fr;
   overflow: hidden;
 }
 
 .art-doodle-frame {
   background: var(--paper-2);
   border-right: 1.5px solid var(--border-soft);
-  padding: 22px;
+  padding: 24px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 10px;
+  gap: 12px;
 }
 
 .art-doodle-img {
@@ -42,7 +42,7 @@
   gap: 8px;
   color: var(--muted);
   text-align: center;
-  padding: 14px;
+  padding: 16px;
 }
 
 .art-doodle-placeholder span {
@@ -50,29 +50,34 @@
 }
 
 .art-doodle-placeholder p {
-  font-size: 10.5px;
+  font-size: 12px;
   margin: 0;
 }
 
 .art-doodle-caption {
   font-size: 16px;
-  color: var(--terracotta);
+  color: var(--terracotta-ink);
   text-align: center;
   margin: 0;
 }
 
 .art-cta {
-  padding: 30px 32px;
+  padding: 32px 32px;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  gap: 18px;
+  gap: 16px;
+}
+
+.art-cta .btn {
+  align-self: flex-start;
 }
 
 .art-cta-text {
   color: var(--muted);
   font-size: 14px;
   line-height: 1.75;
+  max-width: 52ch;
   margin: 0;
 }
 

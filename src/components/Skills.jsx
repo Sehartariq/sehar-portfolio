@@ -3,7 +3,7 @@ import SectionHeading from "./SectionHeading";
 import { skills } from "../data/content";
 import "./Skills.css";
 
-const ICONS = ["🌱", "🧺", "🍄", "🪻", "🐝", "🧶"];
+const ICONS = ["🌱", "🪴", "🍄", "🪻", "🐝", "🧶"];
 
 export default function Skills() {
   return (

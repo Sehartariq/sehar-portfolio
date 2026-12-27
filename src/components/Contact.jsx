@@ -23,11 +23,11 @@ export default function Contact() {
         transition={{ duration: 0.6 }}
       >
         <h3 className="contact-headline font-display">
-          Let's build <span className="text-gradient">something real.</span>
+          Looking for an AI intern who also draws?
         </h3>
         <p className="contact-sub">
           Open to AI/ML internships, research collaborations, and entry-level
-          roles. Reach out — I reply fast.
+          roles.
         </p>
 
         <div className="contact-links">

@@ -45,7 +45,7 @@ export default function Guestbook() {
         {status === "sent" ? (
           <div className="guestbook-thanks">
             <span className="guestbook-thanks-icon">🌸</span>
-            <p>Thank you for stopping by — your note means a lot.</p>
+            <p>Thank you for stopping by, your note means a lot.</p>
           </div>
         ) : (
           <form className="guestbook-form" onSubmit={handleSubmit}>
@@ -54,6 +54,7 @@ export default function Guestbook() {
                 type="text"
                 name="name"
                 placeholder="your name"
+                aria-label="Your name"
                 required
                 className="guestbook-input"
               />
@@ -61,12 +62,14 @@ export default function Guestbook() {
                 type="email"
                 name="email"
                 placeholder="your email (optional)"
+                aria-label="Your email (optional)"
                 className="guestbook-input"
               />
             </div>
             <textarea
               name="message"
               placeholder="say hello, leave a thought, whatever you like..."
+              aria-label="Your note"
               required
               rows={4}
               className="guestbook-textarea"
@@ -76,7 +79,7 @@ export default function Guestbook() {
             </button>
             {status === "error" && (
               <p className="guestbook-error">
-                Something went wrong — please try again in a moment.
+                Something went wrong, please try again in a moment.
               </p>
             )}
           </form>

@@ -1,12 +1,12 @@
 .currently {
-  padding: 24px 26px;
+  padding: 24px 24px;
   width: min(360px, 100%);
 }
 
 .currently-heading {
   font-size: 20px;
-  color: var(--terracotta);
-  margin: 0 0 14px;
+  color: var(--terracotta-ink);
+  margin: 0 0 16px;
 }
 
 .currently-list {
@@ -21,8 +21,8 @@
 .currently-list li {
   display: flex;
   align-items: flex-start;
-  gap: 10px;
-  font-size: 13.5px;
+  gap: 12px;
+  font-size: 14px;
   color: var(--ink);
   line-height: 1.5;
 }

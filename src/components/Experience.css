@@ -1,5 +1,5 @@
 .experience {
-  padding: 40px 24px 90px;
+  padding: 56px 24px;
   max-width: 1080px;
   margin: 0 auto;
   position: relative;
@@ -9,31 +9,31 @@
 .exp-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 44px;
+  gap: 40px;
 }
 
 .exp-col-title {
   font-size: 16px;
   font-weight: 600;
-  color: var(--terracotta);
+  color: var(--terracotta-ink);
   margin: 0 0 16px;
 }
 
 .exp-item {
-  padding: 20px 22px;
-  margin-bottom: 14px;
+  padding: 20px 24px;
+  margin-bottom: 16px;
 }
 
 .exp-item-head {
   display: flex;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 6px;
-  margin-bottom: 6px;
+  gap: 8px;
+  margin-bottom: 8px;
 }
 
 .exp-role {
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 600;
   color: var(--ink);
 }
@@ -45,15 +45,14 @@
 }
 
 .exp-org {
-  font-size: 13px;
+  font-size: 14px;
   color: var(--muted);
-  margin-bottom: 12px;
 }
 
 .exp-points {
-  margin: 0;
+  margin: 12px 0 0;
   padding-left: 18px;
-  font-size: 13px;
+  font-size: 14px;
   color: var(--ink);
   line-height: 1.85;
 }
@@ -65,8 +64,8 @@
 .course-list {
   list-style: none;
   margin: 0;
-  padding: 20px 22px;
-  font-size: 13px;
+  padding: 20px 24px;
+  font-size: 14px;
   color: var(--ink);
   line-height: 2.1;
 }
@@ -80,7 +79,7 @@
   content: "🌼";
   position: absolute;
   left: 0;
-  font-size: 11px;
+  font-size: 12px;
   top: 5px;
 }
 
@@ -91,8 +90,9 @@
   color: var(--muted);
 }
 
-.lang-line::before {
+.course-list .lang-line::before {
   content: "🗣️";
+  top: 14px;
 }
 
 @media (max-width: 780px) {
@@ -103,17 +103,17 @@
 }
 
 .course-pointer {
+  margin-top: 16px;
   display: flex;
   align-items: center;
-  gap: 14px;
-  padding: 18px 22px;
+  gap: 16px;
+  padding: 16px 24px;
   text-decoration: none;
   color: var(--ink);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition: box-shadow 0.2s ease;
 }
 
 .course-pointer:hover {
-  transform: translateY(-2px);
   box-shadow: 0 12px 26px rgba(122, 96, 51, 0.14);
 }
 

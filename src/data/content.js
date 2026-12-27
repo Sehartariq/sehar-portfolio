@@ -1,7 +1,7 @@
 export const profile = {
   name: "Sehar Tariq",
   handle: "@sehar.exe",
-  role: "AI Student // Machine Learning & Applied Research",
+  role: "AI student, machine learning & applied research",
   location: "Islamabad, Pakistan",
   email: "sehartariq119@gmail.com",
   phone: "+92 340 9510105",
@@ -9,15 +9,15 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/sehar-tariq-170937350/",
   resume: "/SeharTariq_CV.pdf",
   tagline:
-    "Undergraduate AI student building applied ML & NLP systems; from RAG-powered healthcare chatbots to real-time vital-signs classifiers. Currently seeking internships & entry-level roles in AI/ML, data science, and research.",
+    "Undergraduate AI student building applied ML & NLP systems, from a healthcare chatbot that answers from real documents to a classifier that reads vital signs. Currently looking for internships & entry-level roles in AI/ML, data science, and research.",
   status: "open to work",
 };
 
 export const stats = [
-  { label: "Projects Shipped", value: "03" },
-  { label: "Model Accuracy", value: "75%" },
-  { label: "Certificates Earned", value: "03" },
-  { label: "Grad Year", value: "2027" },
+  { label: "Projects built", value: "3" },
+  { label: "Activity model accuracy", value: "75%" },
+  { label: "Certificates", value: "3" },
+  { label: "Graduating", value: "2027" },
 ];
 
 export const skills = [
@@ -80,12 +80,12 @@ export const projects = [
     image: null, // e.g. "/projects/onco-rag.jpg"
     video: null, // e.g. "/projects/onco-rag-demo.mp4"
     blurb:
-      "A medical information system using Retrieval-Augmented Generation for fast, accurate healthcare data retrieval — built end-to-end and demoed live to faculty and peers.",
+      "A chatbot that answers medical questions from uploaded documents, using Retrieval-Augmented Generation (RAG).",
     points: [
-      "Multi-modal ingestion pipeline combining OCR (PyTesseract) and speech-to-text for document intake",
-      "FAISS vector database + Groq API for fast, accurate retrieval",
-      "Real-time chatbot interface built in Gradio",
-      "Presented a working end-to-end prototype to faculty and peers",
+      "Reads scanned documents with OCR (PyTesseract) and voice with speech-to-text",
+      "Finds the right passages with FAISS and answers through the Groq API",
+      "Chat interface built in Gradio",
+      "Working prototype presented to faculty and peers",
     ],
     stack: ["Python", "RAG", "FAISS", "Groq API", "OCR", "Gradio"],
     link: "https://github.com/Sehartariq/RAG-based-oncology-assistant-chatbot",
@@ -99,12 +99,12 @@ export const projects = [
     image: null,
     video: null,
     blurb:
-      "A real-time activity classifier and vital-signs estimator built on PPG signal data — turning raw sensor noise into readable, explainable predictions.",
+      "Works out what someone is doing, and estimates their vital signs, from a PPG pulse signal.",
     points: [
-      "MLP-based deep learning model — 75% accuracy on activity classification",
+      "MLP deep learning model with 75% accuracy on activity classification",
       "Heart rate & SpO2 estimation from PPG signals via neural networks",
-      "SHAP applied for model interpretability & feature importance",
-      "Interactive Streamlit dashboard for real-time prediction visualization",
+      "SHAP shows which features drive each prediction",
+      "Streamlit dashboard that shows predictions in real time",
     ],
     stack: ["Python", "TensorFlow/Keras", "SHAP", "Streamlit", "Signal Processing"],
     link: "https://github.com/Sehartariq/intelligent-activity-recognition-and-physiological-monitoring-system-MLP",
@@ -118,12 +118,12 @@ export const projects = [
     image: null,
     video: null,
     blurb:
-      "A digital stopwatch built from scratch in x86 Assembly for EMU8086 — real-time MM:SS display driven entirely by BIOS interrupt-based timing, no libraries to lean on.",
+      "A stopwatch written from scratch in x86 Assembly, with no libraries to lean on.",
     points: [
-      "Start / Stop / Pause / Reset functionality with non-blocking keyboard input",
-      "Real-time MM:SS display updated via BIOS interrupts",
+      "Keeps counting while it listens for key presses",
+      "MM:SS display timed with BIOS interrupts",
       "Keyboard controls: S = start, P = pause, R = reset, Q = quit",
-      "Runs in EMU8086 — open stopwatch.asm and press F5 to emulate",
+      "Runs in EMU8086: open stopwatch.asm and press F5 to emulate",
     ],
     stack: ["x86 Assembly", "EMU8086", "BIOS Interrupts"],
     link: "https://github.com/Sehartariq/digital-stopwatch-Assembly",
@@ -137,20 +137,20 @@ export const education = [
     school: "Air University",
     location: "Islamabad, Pakistan",
     degree: "BS Artificial Intelligence",
-    period: "Sep 2023 — Jun 2027 (expected)",
+    period: "Sep 2023 – Jun 2027 (expected)",
   },
   {
     school: "Govt. Post Graduate College",
     location: "Rawalakot, AJK",
     degree: "F.Sc. (Pre-Medical)",
-    period: "Sep 2019 — Jun 2022",
+    period: "Sep 2019 – Jun 2022",
   },
 ];
 
 export const activities = [
-  "Usher — Indus AI Week 2026, Pakistan",
-  "Decor Team Member — Air University campus events",
-  "Workshop: Vibecoding with Google Antigravity — GDGOC DevSummit 2026, Bahria University Islamabad",
+  "Usher, Indus AI Week 2026, Pakistan",
+  "Decor team member, Air University campus events",
+  "Workshop: Vibecoding with Google Antigravity, GDGOC DevSummit 2026, Bahria University Islamabad",
 ];
 
 export const languages = ["English (Fluent)", "Urdu (Native)"];
@@ -234,7 +234,7 @@ export const thoughts = [
   "Make it. Then make it better.",
   "Debug. Draw. Repeat.",
   "Nothing is wasted if it teaches you what not to do next.",
-  "But why did curiosity killed the cat?",
+  "But why did curiosity kill the cat?",
   "You are allowed to make things nobody asked for.",
   "Rest is part of the process, not a break from it.",
   "Maybe I AM a robot",

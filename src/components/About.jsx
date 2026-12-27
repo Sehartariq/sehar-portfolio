@@ -19,17 +19,17 @@ export default function About() {
         >
           <div className="about-body">
             <p className="about-answer">
-              I'm an AI student, ML & Applied Research enthusiast based in {profile.location}. I like
-              turning messy, real-world signals, scanned medical documents, raw
-              sensor noise, survey spreadsheets, into systems that actually
+              I'm an AI student based in {profile.location}. I like taking messy,
+              real-world data, like scanned medical documents, raw sensor noise
+              and survey spreadsheets, and turning it into systems that actually
               answer a <span className="doodle">question</span>.
             </p>
             <p className="about-answer">
-              That's shown up as a RAG chatbot for oncology data, a deep-learning
+              So far that has meant a RAG chatbot for oncology data, a deep-learning
               pipeline that reads vital signs off a PPG waveform, and a
-              co-authored research paper built from a wide student survey.
+              co-authored research paper built from a student survey.
             </p>
-            <p className="about-answer about-answer-last">
+            <p className="about-answer">
               Currently finishing my BS in Artificial Intelligence at Air
               University (2027) and looking for internships or entry-level
               roles in AI, ML, and applied research.{" "}

@@ -21,8 +21,14 @@ export default function Certificates() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.4 }}
             transition={{ duration: 0.45, delay: (i % 3) * 0.08 }}
-            whileHover={c.image ? { scale: 1.045, y: -6 } : undefined}
+            whileHover={c.image ? { y: -4 } : undefined}
             onClick={() => c.image && setActive(c)}
+            onKeyDown={(e) => {
+              if (c.image && (e.key === "Enter" || e.key === " ")) {
+                e.preventDefault();
+                setActive(c);
+              }
+            }}
             role={c.image ? "button" : undefined}
             tabIndex={c.image ? 0 : undefined}
           >

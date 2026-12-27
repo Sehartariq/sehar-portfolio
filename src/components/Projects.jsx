@@ -15,7 +15,7 @@ export default function Projects() {
           <motion.article
             className="project-card panel"
             key={p.id}
-            initial={{ opacity: 0, y: 40 }}
+            initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.25 }}
             transition={{ duration: 0.55, delay: (i % 2) * 0.1 }}
@@ -40,10 +40,9 @@ export default function Projects() {
             </div>
 
             <div className="project-content">
-              <div className="project-meta">
-                <span className="chip">{p.date}</span>
-                <span className="chip">{p.location}</span>
-              </div>
+              <p className="project-meta">
+                {p.date} · {p.location}
+              </p>
               <h3 className="project-name font-display">{p.name}</h3>
               <p className="project-blurb">{p.blurb}</p>
               <ul className="project-points">

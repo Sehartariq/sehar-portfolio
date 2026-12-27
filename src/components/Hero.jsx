@@ -35,11 +35,7 @@ export default function Hero() {
           animate={{ opacity: 1 }}
           transition={{ delay: 0.4, duration: 0.6 }}
         >
-          Undergraduate AI student building applied ML & NLP {" "}
-           systems; from RAG-powered healthcare
-          chatbots to real-time vital-signs classifiers. Currently seeking{" "}
-          internships & entry-level roles in
-          AI/ML, data science, and research.
+          {profile.tagline}
         </motion.p>
 
         <motion.div
@@ -49,11 +45,11 @@ export default function Hero() {
           transition={{ delay: 0.55, duration: 0.5 }}
         >
           <a className="btn btn-primary" href={profile.resume}>
-            🌻 Download Resume
+            🌻 Download resume
           </a>
           <a className="btn btn-ghost" href="#contact">
-            ✉️ Say Hello
-        </a>
+            ✉️ Say hello
+          </a>
         </motion.div>
 
         <div className="hero-stats">

@@ -1,5 +1,5 @@
 .thought {
-  padding: 20px 24px 70px;
+  padding: 40px 24px;
   max-width: 620px;
   margin: 0 auto;
   display: flex;
@@ -30,7 +30,7 @@
 
 .thought-label {
   font-size: 18px;
-  color: var(--terracotta);
+  color: var(--terracotta-ink);
   margin: 4px 0 10px;
 }
 
@@ -52,7 +52,7 @@
   font-weight: 700;
   color: var(--sage-dark);
   cursor: pointer;
-  transition: all 0.2s ease;
+  transition: background-color 0.2s ease;
 }
 
 .thought-shuffle:hover {

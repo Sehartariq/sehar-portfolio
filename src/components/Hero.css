@@ -19,14 +19,14 @@
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 8px;
-  margin-bottom: 26px;
+  margin-bottom: 24px;
 }
 
 .hero-name {
   font-size: clamp(42px, 8vw, 78px);
   font-weight: 600;
   line-height: 1.05;
-  margin: 10px 0 20px;
+  margin: 12px 0 20px;
   color: var(--ink);
 }
 
@@ -41,8 +41,8 @@
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 14px;
-  margin-bottom: 46px;
+  gap: 16px;
+  margin-bottom: 48px;
 }
 
 .btn {
@@ -50,25 +50,28 @@
   font-weight: 700;
   font-size: 14px;
   text-decoration: none;
-  padding: 14px 24px;
+  padding: 16px 24px;
   border-radius: 999px;
   border: 1.5px solid var(--border-soft);
-  transition: all 0.25s ease;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.12s ease;
   display: inline-flex;
   align-items: center;
   gap: 8px;
 }
 
+.btn:active {
+  transform: scale(0.98);
+}
+
 .btn-primary {
-  background: var(--sage);
-  color: #fffef9;
-  border-color: var(--sage);
+  background: var(--btn);
+  color: var(--on-btn);
+  border-color: var(--btn);
 }
 
 .btn-primary:hover {
-  background: var(--sage-dark);
-  transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(79, 107, 75, 0.3);
+  background: var(--btn-hover);
+  border-color: var(--btn-hover);
 }
 
 .btn-ghost {
@@ -78,32 +81,31 @@
 
 .btn-ghost:hover {
   border-color: var(--terracotta);
-  color: var(--terracotta);
-  transform: translateY(-2px);
+  color: var(--terracotta-ink);
 }
 
 .hero-stats {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 10px;
+  gap: 12px;
 }
 
 .hero-stat {
   background: var(--paper-2);
   border-radius: 16px;
-  padding: 18px 12px;
+  padding: 16px 12px;
   text-align: center;
 }
 
 .hero-stat-value {
   font-size: clamp(22px, 3vw, 30px);
   font-weight: 600;
-  color: var(--terracotta);
+  color: var(--terracotta-ink);
 }
 
 .hero-stat-label {
   margin-top: 6px;
-  font-size: 11px;
+  font-size: 12px;
   color: var(--muted);
   font-weight: 600;
 }

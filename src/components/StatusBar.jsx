@@ -19,10 +19,10 @@ export default function StatusBar() {
 
   return (
     <header className="status-bar">
-      <div className="status-left" onClick={() => scrollTo("hero")} role="button" tabIndex={0}>
+      <button className="status-left" onClick={() => scrollTo("hero")} aria-label="Sehar Tariq, back to top">
         <span className="status-leaf">🌿</span>
         <span className="status-name font-display">Sehar Tariq</span>
-      </div>
+      </button>
 
       <nav className="status-nav">
         {LINKS.map((l) => (
