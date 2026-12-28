@@ -90,46 +90,82 @@
   transform: translateY(-2px);
 }
 
+/* a seed packet: kraft paper with a crimped, zigzag top edge */
 .hero-note {
-  position: relative;
-  background: var(--note-bg);
-  border: 1.5px solid var(--border-soft);
-  border-radius: 4px;
-  padding: 32px 20px 20px;
-  box-shadow: 0 12px 26px rgba(122, 96, 51, 0.14);
+  filter: drop-shadow(0 10px 14px var(--note-shadow));
+  transition: translate 0.25s ease;
 }
 
-.hero-note-pin {
-  position: absolute;
-  top: -20px;
-  left: 50%;
-  margin-left: -19px;
+.hero-note:hover {
+  translate: 0 -4px;
 }
 
-.hero-note ul {
-  list-style: none;
-  margin: 0;
-  padding: 0;
+.packet {
+  --zig: 12px;
+  background:
+    repeating-linear-gradient(90deg, var(--note-line) 0 1.5px, transparent 1.5px 7px) 0 0 / 100% 34px no-repeat,
+    var(--note-bg);
+  padding: 48px 24px 20px;
+  border-radius: 0 0 8px 8px;
+  -webkit-mask:
+    conic-gradient(from 135deg at top, transparent, #000 1deg 89deg, transparent 90deg) 50% 0 / var(--zig) 6px repeat-x,
+    linear-gradient(#000 0 0) 0 100% / 100% calc(100% - 6px) no-repeat;
+  mask:
+    conic-gradient(from 135deg at top, transparent, #000 1deg 89deg, transparent 90deg) 50% 0 / var(--zig) 6px repeat-x,
+    linear-gradient(#000 0 0) 0 100% / 100% calc(100% - 6px) no-repeat;
+}
+
+.packet-title {
+  margin: 0 0 12px;
+  text-align: center;
   font-size: 22px;
-  line-height: 1.1;
+  font-weight: 600;
+  line-height: 1.2;
   color: var(--ink);
 }
 
-.hero-note li {
+.packet-window {
+  margin: 0 0 12px;
+  border-radius: 108px 108px 6px 6px;
+  overflow: hidden;
+  background: var(--note-window);
+  border: 1.5px solid var(--note-line);
+}
+
+.packet-flower {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.packet-rows {
+  margin: 0;
+}
+
+.packet-rows div {
   display: flex;
-  align-items: center;
+  align-items: baseline;
+  justify-content: space-between;
   gap: 12px;
-  padding: 12px 0;
+  padding: 6px 0;
 }
 
-.hero-note li + li {
-  border-top: 1.5px dashed var(--border-soft);
+.packet-rows div + div {
+  border-top: 1.5px dashed var(--note-line);
 }
 
-.hero-note strong {
-  font-size: 28px;
-  font-weight: 700;
-  color: var(--terracotta-ink);
+.packet-rows dt {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.packet-rows dd {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  white-space: nowrap;
+  color: var(--note-accent);
 }
 
 .hero-scroll-cue {
@@ -157,7 +193,7 @@
     gap: 40px;
   }
   .hero-note {
-    width: min(320px, 100%);
+    width: min(280px, 100%);
     justify-self: center;
   }
 }

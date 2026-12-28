@@ -11,7 +11,7 @@
 .thought-note {
   position: relative;
   background: var(--note-bg);
-  border: 1.5px solid var(--border-soft);
+  border: 1.5px solid var(--note-line);
   border-radius: 4px;
   padding: 30px 30px 26px;
   width: min(460px, 100%);
@@ -30,7 +30,7 @@
 
 .thought-label {
   font-size: 18px;
-  color: var(--terracotta-ink);
+  color: var(--note-accent);
   margin: 4px 0 10px;
 }
 
@@ -44,18 +44,18 @@
 
 .thought-shuffle {
   background: none;
-  border: 1.5px dashed var(--border-soft);
+  border: 1.5px dashed var(--note-line);
   border-radius: 999px;
   padding: 6px 14px;
   font-family: var(--font-body);
   font-size: 12px;
   font-weight: 700;
-  color: var(--sage-dark);
+  color: var(--ink);
   cursor: pointer;
   transition: background-color 0.2s ease;
 }
 
 .thought-shuffle:hover {
-  background: var(--paper-2);
+  background: var(--note-window);
   border-style: solid;
 }

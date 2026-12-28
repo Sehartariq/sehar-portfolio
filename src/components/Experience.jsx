@@ -55,21 +55,6 @@ export default function Experience() {
               <div className="exp-org">{ed.school}, {ed.location}</div>
             </motion.div>
           ))}
-
-          <motion.a
-            href="#certificates"
-            className="course-pointer panel"
-            initial={{ opacity: 0, y: 16 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.4 }}
-            transition={{ duration: 0.5 }}
-          >
-            <Icon name="cap" size={32} />
-            <span>
-              <span className="course-pointer-title font-display">Courses & Certificates</span>
-              <span className="course-pointer-sub">see the actual certificates ↑</span>
-            </span>
-          </motion.a>
         </div>
 
         <div className="exp-col">
@@ -88,6 +73,21 @@ export default function Experience() {
             ))}
             <li className="lang-line"><Icon name="speech" size={22} />{languages.join(" · ")}</li>
           </motion.ul>
+
+          <motion.a
+            href="#certificates"
+            className="course-pointer panel"
+            initial={{ opacity: 0, y: 16 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.4 }}
+            transition={{ duration: 0.5 }}
+          >
+            <Icon name="cap" size={32} />
+            <span>
+              <span className="course-pointer-title font-display">Courses & Certificates</span>
+              <span className="course-pointer-sub">see the actual certificates ↑</span>
+            </span>
+          </motion.a>
         </div>
       </div>
     </section>

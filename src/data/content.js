@@ -13,51 +13,67 @@ export const profile = {
   status: "open to work",
 };
 
-export const stats = [
-  { value: "3", label: "projects built", icon: "hammer" },
-  { value: "75%", label: "activity model accuracy", icon: "heart" },
-  { value: "3", label: "certificates", icon: "cap" },
-  { value: "2027", label: "graduation", icon: "sprout" },
-];
+// The seed packet at the top of the page.
+export const seedPacket = {
+  title: "Sehar's garden",
+  rows: [
+    { label: "planted", value: "Sep 2023" },
+    { label: "blooms", value: "Jun 2027" },
+    { label: "projects with demos", value: "3" },
+    { label: "certificates", value: "3" },
+  ],
+};
 
 export const skills = [
   {
-    group: "Languages & Core",
-    items: ["Python", "SQL", "Git & GitHub"],
+    group: "Programming",
+    items: ["Python", "JavaScript", "SQL & database design", "Git & GitHub"],
+  },
+  {
+    group: "Web & Backend",
+    items: [
+      "React & Next.js",
+      "Node.js & REST APIs",
+      "HTML & CSS",
+      "JWT login & user roles (RBAC)",
+      "Postman",
+    ],
   },
   {
     group: "ML / DL",
     items: [
       "Scikit-learn",
-      "TensorFlow",
-      "Keras",
+      "TensorFlow & Keras",
+      "OpenCV",
       "Explainable AI (SHAP)",
     ],
   },
   {
-    group: "NLP & Retrieval",
-    items: ["RAG Pipelines", "FAISS", "Groq API", "Prompt Design"],
+    group: "NLP & Chatbots",
+    items: [
+      "RAG pipelines",
+      "FAISS vector search",
+      "Prompt design (Groq API)",
+      "Gradio & Streamlit",
+    ],
   },
   {
-    group: "Data & Vision",
+    group: "Data Analysis",
     items: [
-      "Pandas / NumPy",
+      "Pandas & NumPy",
       "SPSS & R",
-      "Matplotlib / Seaborn",
-      "OpenCV",
+      "Matplotlib & Seaborn",
+      "MS Office",
     ],
   },
   {
     group: "Research",
     items: [
-      "Research Methodology",
-      "Scientific Writing",
-      "Survey Design",
+      "Research methodology",
+      "Scientific writing",
+      "Survey design",
+      "Presenting to non-technical people",
     ],
-  },
-  {
-    group: "Tooling",
-    items: ["Gradio", "Streamlit", "MS Office Suite"],
   },
 ];
 
@@ -135,7 +151,19 @@ export const projects = [
   },
 ];
 
-export const experience = [];
+export const experience = [
+  {
+    role: "AI Intern",
+    org: "Special Communications Organization (SCO)",
+    location: "Rawalakot, AJK",
+    period: "Jun 2025 – Sep 2025",
+    points: [
+      "Developed a RAG chatbot that finds oncology information, and later grew it into the full prototype above",
+      "Built and tested how it takes in documents and searches them, with guidance from senior staff",
+      "Turned an internal prototype into a system ready to demo",
+    ],
+  },
+];
 
 export const education = [
   {

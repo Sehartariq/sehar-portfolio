@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
-import { profile, stats } from "../data/content";
+import { profile, seedPacket } from "../data/content";
 import Icon from "./Icon";
+import SunflowerPlate from "./SunflowerPlate";
 import "./Hero.css";
 
 export default function Hero() {
@@ -58,21 +59,24 @@ export default function Hero() {
 
         <motion.div
           className="hero-note"
-          initial={{ opacity: 0, y: 16, rotate: 0 }}
-          animate={{ opacity: 1, y: 0, rotate: 2 }}
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.6, duration: 0.5 }}
         >
-          <Icon className="hero-note-pin" name="pushpin" size={38} />
-          <ul className="font-hand">
-            {stats.map((s) => (
-              <li key={s.label}>
-                <Icon name={s.icon} size={32} />
-                <span>
-                  <strong>{s.value}</strong> {s.label}
-                </span>
-              </li>
-            ))}
-          </ul>
+          <div className="packet">
+            <p className="packet-title font-display">{seedPacket.title}</p>
+            <div className="packet-window">
+              <SunflowerPlate />
+            </div>
+            <dl className="packet-rows">
+              {seedPacket.rows.map((row) => (
+                <div key={row.label}>
+                  <dt>{row.label}</dt>
+                  <dd className="font-display">{row.value}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
         </motion.div>
       </div>
 
