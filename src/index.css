@@ -26,8 +26,8 @@
   --font-hand: "Caveat", cursive;
 
   --cream-translucent: rgba(250, 243, 230, 0.82);
-  /* golden light around a card on hover */
-  --glow: 0 0 18px rgba(231, 172, 56, 0.6), 0 0 56px 6px rgba(231, 172, 56, 0.42);
+  /* light around a card on hover: soft brown by day, soft gold by night */
+  --glow: 0 14px 38px rgba(122, 96, 51, 0.2);
 
   --note-bg: #ecdab8;
   --note-window: #fbf1dc;
@@ -249,7 +249,7 @@ a {
   --on-btn: #171622;
 
   --cream-translucent: rgba(23, 22, 34, 0.82);
-  --glow: 0 0 18px rgba(240, 192, 92, 0.5), 0 0 60px 8px rgba(240, 192, 92, 0.32);
+  --glow: 0 6px 34px rgba(240, 192, 92, 0.28);
   --note-bg: #4a3556;
   --note-window: #5d456b;
   --note-line: #7d628c;

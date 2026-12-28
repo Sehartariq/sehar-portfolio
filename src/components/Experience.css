@@ -112,7 +112,6 @@
 
 .course-pointer:hover {
   translate: 0 -2px;
-  border-color: var(--gold);
   box-shadow: var(--glow);
 }
 

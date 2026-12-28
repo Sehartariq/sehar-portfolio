@@ -170,7 +170,7 @@ export default function FallingLeaves() {
       canvas.width = width * ratio;
       canvas.height = height * ratio;
       ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
-      const count = Math.round(Math.min(34, Math.max(11, width / 52)));
+      const count = Math.round(Math.min(28, Math.max(9, width / 63)));
       while (leaves.length < count) leaves.push(makeLeaf(width, height, true));
       leaves.length = count;
       leaves.sort((a, b) => a.near - b.near);

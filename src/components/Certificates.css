@@ -22,7 +22,6 @@
 }
 
 .cert-clickable:hover {
-  border-color: var(--gold);
   box-shadow: var(--glow);
 }
 

@@ -23,7 +23,6 @@
 
 .project-card:hover {
   translate: 0 -3px;
-  border-color: var(--gold);
   box-shadow: var(--glow);
 }
 

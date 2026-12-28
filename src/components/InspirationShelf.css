@@ -21,7 +21,6 @@
 .shelf-item:hover {
   translate: 0 -4px;
   rotate: 0.6deg;
-  border-color: var(--gold);
   box-shadow: var(--glow);
 }
 
