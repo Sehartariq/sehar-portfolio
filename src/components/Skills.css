@@ -20,7 +20,8 @@
 .skill-card:hover {
   translate: 0 -4px;
   rotate: -0.4deg;
-  box-shadow: 0 14px 30px rgba(122, 96, 51, 0.14);
+  border-color: var(--gold);
+  box-shadow: var(--glow);
 }
 
 .skill-card-head {

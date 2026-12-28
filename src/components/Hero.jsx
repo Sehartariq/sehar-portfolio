@@ -48,7 +48,7 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.55, duration: 0.5 }}
           >
-            <a className="btn btn-primary" href={profile.resume}>
+            <a className="btn btn-primary" href={profile.resume} download="Sehar_Tariq_CV.pdf">
               <Icon name="sunflower" size={28} /> Download resume
             </a>
             <a className="btn btn-ghost" href="#contact">

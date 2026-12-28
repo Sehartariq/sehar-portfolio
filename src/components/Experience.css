@@ -112,7 +112,8 @@
 
 .course-pointer:hover {
   translate: 0 -2px;
-  box-shadow: 0 12px 26px rgba(122, 96, 51, 0.14);
+  border-color: var(--gold);
+  box-shadow: var(--glow);
 }
 
 .course-pointer-title {

@@ -15,12 +15,14 @@
 .shelf-item {
   padding: 20px 18px;
   text-align: center;
-  transition: translate 0.25s ease, rotate 0.25s ease;
+  transition: translate 0.25s ease, rotate 0.25s ease, box-shadow 0.25s ease;
 }
 
 .shelf-item:hover {
   translate: 0 -4px;
   rotate: 0.6deg;
+  border-color: var(--gold);
+  box-shadow: var(--glow);
 }
 
 .shelf-icon {

@@ -23,7 +23,8 @@
 
 .project-card:hover {
   translate: 0 -3px;
-  box-shadow: 0 16px 34px rgba(122, 96, 51, 0.16);
+  border-color: var(--gold);
+  box-shadow: var(--glow);
 }
 
 .project-card:nth-child(even) .project-photo {
