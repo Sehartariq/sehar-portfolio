@@ -27,7 +27,7 @@ export default function Experience() {
                     <span className="exp-role font-display">{e.role}</span>
                     <span className="exp-period">{e.period}</span>
                   </div>
-                  <div className="exp-org">{e.org}, {e.location}</div>
+                  <div className="exp-org">{[e.org, e.location].filter(Boolean).join(", ")}</div>
                   <ul className="exp-points">
                     {e.points.map((pt) => (
                       <li key={pt}>{pt}</li>
@@ -52,7 +52,7 @@ export default function Experience() {
                 <span className="exp-role font-display">{ed.degree}</span>
                 <span className="exp-period">{ed.period}</span>
               </div>
-              <div className="exp-org">{ed.school}, {ed.location}</div>
+              <div className="exp-org">{[ed.school, ed.location].filter(Boolean).join(", ")}</div>
             </motion.div>
           ))}
         </div>

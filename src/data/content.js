@@ -155,7 +155,6 @@ export const experience = [
   {
     role: "AI Intern",
     org: "Special Communications Organization (SCO)",
-    location: "Rawalakot, AJK",
     period: "Jun 2025 – Sep 2025",
     points: [
       "Developed a RAG chatbot that finds oncology information, and later grew it into the full prototype above",
@@ -174,7 +173,6 @@ export const education = [
   },
   {
     school: "Govt. Post Graduate College",
-    location: "Rawalakot, AJK",
     degree: "F.Sc. (Pre-Medical)",
     period: "Sep 2019 – Jun 2022",
   },
