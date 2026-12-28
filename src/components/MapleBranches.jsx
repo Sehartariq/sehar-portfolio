@@ -13,7 +13,6 @@ const LONG = {
     reach: 150,
     leafiness: 0.2,
     leafSize: 0.44,
-    greenLeaves: 3,
   }),
 };
 
@@ -28,7 +27,6 @@ const LONG_SMALL = {
     reach: 62,
     leafiness: 0.2,
     leafSize: 0.27,
-    greenLeaves: 1,
   }),
 };
 
@@ -43,7 +41,6 @@ const SHORT = {
     reach: 90,
     leafiness: 0.22,
     leafSize: 0.44,
-    greenLeaves: 1,
   }),
 };
 

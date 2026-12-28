@@ -57,12 +57,11 @@ function taper(line, from, to, random) {
 
 const COLOURS = ["rust", "copper", "amber", "russet", "copper", "amber", "rust", "green"];
 
-export function growBranch({ seed, limb, width, twigs, reach, leafiness, leafSize, greenLeaves }) {
+export function growBranch({ seed, limb, width, twigs, reach, leafiness, leafSize }) {
   const random = seeded(seed);
   const between = (a, b) => a + (b - a) * random();
   const wood = [];
   const leaves = [];
-  const tips = [];
 
   // Leaves keep their distance, so the branch still looks half bare.
   const hangLeaf = ([x, y]) => {
@@ -106,10 +105,7 @@ export function growBranch({ seed, limb, width, twigs, reach, leafiness, leafSiz
         side = random() < 0.75 ? -side : side;
       }
     }
-    if (length > 14) {
-      tips.push(line[line.length - 1]);
-      if (random() < leafiness) hangLeaf(line[line.length - 1]);
-    }
+    if (length > 14 && random() < leafiness) hangLeaf(line[line.length - 1]);
   };
 
   const main = curve(limb, 14);
@@ -134,25 +130,6 @@ export function growBranch({ seed, limb, width, twigs, reach, leafiness, leafSiz
     const at = Math.floor(between(0.1, 0.95) * (main.length - 1));
     const dir = random() < 0.5 ? -1 : 1;
     sprout(main[at], heading(main, at) + dir * between(0.7, 1.4), between(5, 13), 2, 0);
-  }
-
-  // A few small green leaves on tips that are still bare. They use their
-  // own random numbers, so changing them never changes the shape of the wood.
-  const pick = seeded(seed + 1000);
-  const bare = tips.map((tip) => ({ tip, order: pick() })).sort((a, b) => a.order - b.order);
-  let added = 0;
-  for (const { tip: [x, y] } of bare) {
-    if (added === greenLeaves) break;
-    const s = leafSize * (0.36 + pick() * 0.42);
-    if (leaves.some((l) => Math.hypot(l.x - x, l.y - y) < (l.s + s) * 55)) continue;
-    leaves.push({
-      x: +x.toFixed(1),
-      y: +y.toFixed(1),
-      r: Math.round(pick() * 90 - 45),
-      s: +s.toFixed(2),
-      c: "green",
-    });
-    added++;
   }
 
   return { wood: wood.join(""), leaves };
