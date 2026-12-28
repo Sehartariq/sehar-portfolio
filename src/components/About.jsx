@@ -7,7 +7,7 @@ import "./About.css";
 export default function About() {
   return (
     <section className="about" id="about">
-      <SectionHeading icon="📖" title="A Little About Me" subtitle="from my field notes" />
+      <SectionHeading icon="book" title="A Little About Me" subtitle="from my field notes" />
 
       <div className="about-layout">
         <motion.div

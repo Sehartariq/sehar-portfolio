@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import SectionHeading from "./SectionHeading";
+import Icon from "./Icon";
 import CertificateLightbox from "./CertificateLightbox";
 import { certificates } from "../data/content";
 import "./Certificates.css";
@@ -10,7 +11,7 @@ export default function Certificates() {
 
   return (
     <section className="certificates" id="certificates">
-      <SectionHeading icon="🎓" title="Certificates" subtitle="little proofs of the learning" />
+      <SectionHeading icon="cap" title="Certificates" subtitle="little proofs of the learning" />
 
       <div className="cert-grid">
         {certificates.map((c, i) => (
@@ -21,7 +22,7 @@ export default function Certificates() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.4 }}
             transition={{ duration: 0.45, delay: (i % 3) * 0.08 }}
-            whileHover={c.image ? { y: -4 } : undefined}
+            whileHover={c.image ? { scale: 1.045, y: -6 } : undefined}
             onClick={() => c.image && setActive(c)}
             onKeyDown={(e) => {
               if (c.image && (e.key === "Enter" || e.key === " ")) {
@@ -37,7 +38,7 @@ export default function Certificates() {
                 <img className="cert-image" src={c.image} alt={c.title} />
               ) : (
                 <div className="cert-placeholder">
-                  <span>📜</span>
+                  <Icon name="paper" size={36} />
                   <p>add image in content.js</p>
                 </div>
               )}

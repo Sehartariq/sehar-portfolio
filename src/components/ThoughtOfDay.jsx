@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { thoughts } from "../data/content";
+import Icon from "./Icon";
 import "./ThoughtOfDay.css";
 
 function dayIndex() {
@@ -30,11 +31,11 @@ export default function ThoughtOfDay() {
         viewport={{ once: true, amount: 0.5 }}
         transition={{ duration: 0.5 }}
       >
-        <span className="thought-pin">📌</span>
+        <Icon className="thought-pin" name="pushpin" size={38} />
         <p className="thought-label font-hand">thought of the day</p>
         <p className="thought-text font-display">"{thoughts[index]}"</p>
         <button className="thought-shuffle" onClick={shuffle}>
-          🦋 another one
+          <Icon name="butterfly" size={20} /> another one
         </button>
       </motion.div>
     </section>

@@ -27,13 +27,29 @@
 
   --cream-translucent: rgba(250, 243, 230, 0.82);
   --note-bg: #fff6d9;
+  --photo: #fffefb;
+  --tape: rgba(226, 190, 120, 0.6);
 
   /* autumn leaves, day mode only */
-  --leaf-rust: #b9603c;
-  --leaf-amber: #d9a441;
-  --leaf-copper: #cf8552;
-  --leaf-russet: #a5533f;
+  --leaf-rust: #b8452f;
+  --leaf-amber: #e0aa3e;
+  --leaf-copper: #d9803c;
+  --leaf-russet: #94603c;
+  --leaf-green: #8f9a4f;
   --bark: #8a6a4d;
+
+  /* hand-drawn icons */
+  --icon-ink: #4a3f33;
+  --icon-red: #b5603c;
+  --icon-sage: #9db392;
+  --icon-gold: #e6b856;
+  --icon-terracotta: #d58d66;
+  --icon-rose: #e5a3a0;
+  --icon-sky: #a9c8d6;
+  --icon-paper: #fffdf6;
+  --icon-straw: #e3c793;
+  --icon-bark: #a9805c;
+  --icon-lilac: #b9a5d1;
 }
 
 * {
@@ -141,16 +157,9 @@ a {
   gap: 8px;
 }
 
-.chip {
-  font-family: var(--font-body);
-  font-weight: 600;
-  font-size: 12px;
-  padding: 6px 12px;
-  border-radius: 999px;
-  border: 1.5px solid var(--border-soft);
-  color: var(--sage-dark);
-  background: var(--paper);
-  white-space: nowrap;
+.icon {
+  flex: none;
+  vertical-align: middle;
 }
 
 .panel {
@@ -190,11 +199,14 @@ a {
 }
 
 .doodle::after {
-  content: "✨";
+  content: "";
+  width: 16px;
+  height: 16px;
+  background: var(--gold);
+  clip-path: polygon(50% 0, 60% 38%, 100% 50%, 60% 62%, 50% 100%, 40% 62%, 0 50%, 40% 38%);
   position: absolute;
   top: -18px;
   right: -14px;
-  font-size: 14px;
   opacity: 0;
   transform: scale(0.5) rotate(-15deg);
   transition: opacity 0.25s ease, transform 0.25s ease;
@@ -234,6 +246,20 @@ a {
 
   --cream-translucent: rgba(23, 22, 34, 0.82);
   --note-bg: #2c2818;
+  --photo: #35324a;
+  --tape: rgba(200, 165, 100, 0.45);
+
+  --icon-ink: #ece2cf;
+  --icon-red: #f0a27c;
+  --icon-sage: #5f7d57;
+  --icon-gold: #b58a34;
+  --icon-terracotta: #a9633f;
+  --icon-rose: #a7676a;
+  --icon-sky: #54798c;
+  --icon-paper: #3a3750;
+  --icon-straw: #7d6641;
+  --icon-bark: #6f4f36;
+  --icon-lilac: #77639a;
 }
 
 [data-theme="dark"] body {

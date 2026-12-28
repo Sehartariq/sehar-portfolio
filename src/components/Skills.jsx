@@ -1,14 +1,15 @@
 import { motion } from "framer-motion";
 import SectionHeading from "./SectionHeading";
+import Icon from "./Icon";
 import { skills } from "../data/content";
 import "./Skills.css";
 
-const ICONS = ["🌱", "🪴", "🍄", "🪻", "🐝", "🧶"];
+const ICONS = ["sprout", "pot", "mushroom", "lavender", "bee", "yarn"];
 
 export default function Skills() {
   return (
     <section className="skills" id="skills">
-      <SectionHeading icon="🧺" title="Things I've Grown" subtitle="skills, tended over time" />
+      <SectionHeading icon="basket" title="Things I've Grown" subtitle="skills, tended over time" />
 
       <div className="skills-grid">
         {skills.map((group, i) => (
@@ -21,16 +22,14 @@ export default function Skills() {
             transition={{ duration: 0.45, delay: (i % 3) * 0.08 }}
           >
             <div className="skill-card-head">
-              <span className="skill-icon">{ICONS[i % ICONS.length]}</span>
+              <Icon name={ICONS[i % ICONS.length]} size={40} />
               <h3 className="font-display">{group.group}</h3>
             </div>
-            <div className="skill-items">
+            <ul className="skill-items">
               {group.items.map((item) => (
-                <span className="chip skill-chip" key={item}>
-                  {item}
-                </span>
+                <li key={item}>{item}</li>
               ))}
-            </div>
+            </ul>
           </motion.div>
         ))}
       </div>

@@ -5,11 +5,11 @@ import "./MapleBranches.css";
 const LEAVES = [
   { x: 52, y: 47, r: 24, s: 0.62, c: "copper" },
   { x: 98, y: 64, r: -14, s: 0.72, c: "rust" },
-  { x: 134, y: 26, r: -150, s: 0.46, c: "amber" },
+  { x: 134, y: 26, r: -150, s: 0.46, c: "green" },
   { x: 150, y: 80, r: 18, s: 0.58, c: "amber" },
   { x: 120, y: 128, r: 30, s: 0.6, c: "russet" },
   { x: 96, y: 168, r: 8, s: 0.7, c: "copper" },
-  { x: 138, y: 160, r: -34, s: 0.5, c: "amber" },
+  { x: 138, y: 160, r: -34, s: 0.5, c: "green" },
   { x: 204, y: 92, r: -12, s: 0.68, c: "copper" },
   { x: 226, y: 48, r: -128, s: 0.46, c: "rust" },
   { x: 256, y: 104, r: 14, s: 0.54, c: "russet" },
@@ -33,13 +33,15 @@ function Branch({ className }) {
         <path d="M284 112C298 104 310 94 318 82" strokeWidth="2.5" />
         <path d="M-10 30C10 70 26 130 34 196" strokeWidth="4" />
       </g>
-      {LEAVES.map((l) => (
+      {LEAVES.map((l, i) => (
         <g
           key={`${l.x}-${l.y}`}
           transform={`translate(${l.x} ${l.y}) rotate(${l.r}) scale(${l.s})`}
           style={{ color: `var(--leaf-${l.c})` }}
         >
-          <MapleLeaf />
+          <g className="maple-sway" style={{ animationDuration: `${3.4 + (i % 5) * 0.7}s`, animationDelay: `${-i * 0.9}s` }}>
+            <MapleLeaf />
+          </g>
         </g>
       ))}
     </svg>

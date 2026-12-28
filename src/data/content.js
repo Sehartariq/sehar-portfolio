@@ -14,10 +14,10 @@ export const profile = {
 };
 
 export const stats = [
-  { label: "Projects built", value: "3" },
-  { label: "Activity model accuracy", value: "75%" },
-  { label: "Certificates", value: "3" },
-  { label: "Graduating", value: "2027" },
+  { value: "3", label: "projects built", icon: "hammer" },
+  { value: "75%", label: "activity model accuracy", icon: "heart" },
+  { value: "3", label: "certificates", icon: "cap" },
+  { value: "2027", label: "graduation", icon: "sprout" },
 ];
 
 export const skills = [
@@ -69,16 +69,19 @@ export const skills = [
 //   video: "/projects/your-file.mp4"
 // You can set BOTH, or neither (the card just won't show that part).
 // Leave them as null if you don't have media yet.
+// caption is the handwritten line under the video or image.
+// icon is a drawn icon, see the names in icons.js.
 // ─────────────────────────────────────────────────────────────
 export const projects = [
   {
     id: "01",
-    codename: null,
     name: "Oncology RAG-based Chatbot",
     date: "Sep 2025",
     location: "Islamabad",
-    image: null, // e.g. "/projects/onco-rag.jpg"
-    video: null, // e.g. "/projects/onco-rag-demo.mp4"
+    icon: "stethoscope",
+    image: "/projects/oncobot-demo.jpg",
+    video: "/projects/oncobot-demo.mp4",
+    caption: "OncoBot summing up a medical report",
     blurb:
       "A chatbot that answers medical questions from uploaded documents, using Retrieval-Augmented Generation (RAG).",
     points: [
@@ -92,12 +95,13 @@ export const projects = [
   },
   {
     id: "02",
-    codename: null,
     name: "Intelligent Activity Recognition & Physiological Estimation",
     date: "Jan 2026",
     location: "Islamabad",
-    image: null,
-    video: null,
+    icon: "heart",
+    image: "/projects/health-demo.jpg",
+    video: "/projects/health-demo.mp4",
+    caption: "the dashboard reading a pulse signal",
     blurb:
       "Works out what someone is doing, and estimates their vital signs, from a PPG pulse signal.",
     points: [
@@ -111,12 +115,13 @@ export const projects = [
   },
   {
     id: "03",
-    codename: null,
     name: "Digital Stopwatch in x86 Assembly",
     date: "2025",
     location: "Islamabad",
-    image: null,
-    video: null,
+    icon: "stopwatch",
+    image: "/projects/stopwatch-demo.jpg",
+    video: "/projects/stopwatch-demo.mp4",
+    caption: "start, pause and reset, all in Assembly",
     blurb:
       "A stopwatch written from scratch in x86 Assembly, with no libraries to lean on.",
     points: [
@@ -220,7 +225,7 @@ export const currently = {
   reading: "a few research papers on LLMs and RAG pipelines",
   making: "a tiny Streamlit dashboard for fun",
   listening: "lofi beats while I debug",
-  feeling: "curious 🌱",
+  feeling: "curious",
 };
 
 // ─────────────────────────────────────────────────────────────
@@ -257,25 +262,25 @@ export const shelf = [
     title: "Attention Is All You Need",
     by: "Vaswani et al.",
     note: "the paper that keeps giving",
-    icon: "📄",
+    icon: "paper",
   },
   {
     title: "Howl's Moving Castle",
     by: "Studio Ghibli",
     note: "the reason this site looks like this",
-    icon: "🎬",
+    icon: "clapper",
   },
   {
     title: "The Alignment Problem",
     by: "Brian Christian",
     note: "made me think differently about ML ethics",
-    icon: "📚",
+    icon: "book",
   },
   {
     title: "Sketchbook doodles",
     by: "me, always",
     note: "half my ideas start as a margin drawing",
-    icon: "✏️",
+    icon: "pencil",
   },
 ];
 

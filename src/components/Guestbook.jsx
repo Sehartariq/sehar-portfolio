@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import SectionHeading from "./SectionHeading";
+import Icon from "./Icon";
 import { guestbook } from "../data/content";
 import "./Guestbook.css";
 
@@ -33,7 +34,7 @@ export default function Guestbook() {
 
   return (
     <section className="guestbook" id="guestbook">
-      <SectionHeading icon="✉️" title="Leave a Note" subtitle="the guestbook is open" />
+      <SectionHeading icon="envelope" title="Leave a Note" subtitle="the guestbook is open" />
 
       <motion.div
         className="guestbook-panel panel"
@@ -44,7 +45,7 @@ export default function Guestbook() {
       >
         {status === "sent" ? (
           <div className="guestbook-thanks">
-            <span className="guestbook-thanks-icon">🌸</span>
+            <Icon className="guestbook-thanks-icon" name="blossom" size={48} />
             <p>Thank you for stopping by, your note means a lot.</p>
           </div>
         ) : (
@@ -75,7 +76,7 @@ export default function Guestbook() {
               className="guestbook-textarea"
             />
             <button className="btn btn-primary" type="submit" disabled={status === "sending"}>
-              {status === "sending" ? "sending..." : "🌿 sign the guestbook"}
+              {status === "sending" ? "sending..." : <><Icon name="sprig" size={26} /> sign the guestbook</>}
             </button>
             {status === "error" && (
               <p className="guestbook-error">

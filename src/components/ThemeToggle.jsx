@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import Icon from "./Icon";
 import "./ThemeToggle.css";
 
 export default function ThemeToggle() {
@@ -23,7 +24,7 @@ export default function ThemeToggle() {
       aria-label={dark ? "Switch to daytime" : "Switch to nighttime"}
       title={dark ? "Switch to daytime" : "Switch to nighttime, with fireflies"}
     >
-      {dark ? "🌙" : "☀️"}
+      <Icon name={dark ? "moon" : "sun"} size={26} />
     </button>
   );
 }

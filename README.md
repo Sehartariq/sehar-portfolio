@@ -46,7 +46,12 @@ an image become clickable and open it in a new tab.
 
 Same pattern — see the comment above `export const projects`. Drop files
 in `public/projects/`, set `image` and/or `video` on that project. Leave
-both `null` and the card falls back to the current icon + codename look.
+both `null` and the card shows its drawn icon instead.
+
+### Icons
+
+The icons are drawn shapes in `src/data/icons.js`. In `content.js`, set an
+`icon` field to one of the names in that file.
 
 ### Art Corner
 

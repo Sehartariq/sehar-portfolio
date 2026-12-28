@@ -1,14 +1,16 @@
 import { motion } from "framer-motion";
 import { profile, stats } from "../data/content";
+import Icon from "./Icon";
 import "./Hero.css";
 
 export default function Hero() {
   return (
     <section className="hero" id="hero">
       <div className="hero-frame panel">
+        <div className="hero-text">
         <div className="hero-frame-header">
-          <span className="chip">🌾 {profile.status.replace(/_/g, " ")}</span>
-          <span className="chip">📍 {profile.location}</span>
+          <span><Icon name="wheat" size={28} /> {profile.status}</span>
+          <span><Icon name="pin" size={26} /> {profile.location}</span>
         </div>
 
         <motion.p
@@ -45,27 +47,33 @@ export default function Hero() {
           transition={{ delay: 0.55, duration: 0.5 }}
         >
           <a className="btn btn-primary" href={profile.resume}>
-            🌻 Download resume
+            <Icon name="sunflower" size={28} /> Download resume
           </a>
           <a className="btn btn-ghost" href="#contact">
-            ✉️ Say hello
+            <Icon name="envelope" size={26} /> Say hello
           </a>
         </motion.div>
 
-        <div className="hero-stats">
-          {stats.map((s, i) => (
-            <motion.div
-              className="hero-stat"
-              key={s.label}
-              initial={{ opacity: 0, y: 14 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.7 + i * 0.08, duration: 0.4 }}
-            >
-              <div className="hero-stat-value font-display">{s.value}</div>
-              <div className="hero-stat-label">{s.label}</div>
-            </motion.div>
-          ))}
         </div>
+
+        <motion.div
+          className="hero-note"
+          initial={{ opacity: 0, y: 16, rotate: 0 }}
+          animate={{ opacity: 1, y: 0, rotate: 2 }}
+          transition={{ delay: 0.6, duration: 0.5 }}
+        >
+          <Icon className="hero-note-pin" name="pushpin" size={38} />
+          <ul className="font-hand">
+            {stats.map((s) => (
+              <li key={s.label}>
+                <Icon name={s.icon} size={32} />
+                <span>
+                  <strong>{s.value}</strong> {s.label}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </motion.div>
       </div>
 
       <div className="hero-scroll-cue font-hand">

@@ -27,11 +27,6 @@
   line-height: 1.5;
 }
 
-.currently-icon {
-  font-size: 16px;
-  margin-top: 1px;
-}
-
 .currently-label {
   font-weight: 700;
   color: var(--sage-dark);

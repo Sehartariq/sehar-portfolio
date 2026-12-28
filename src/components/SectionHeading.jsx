@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import Icon from "./Icon";
 import "./SectionHeading.css";
 
 export default function SectionHeading({ icon, title, subtitle }) {
@@ -10,7 +11,7 @@ export default function SectionHeading({ icon, title, subtitle }) {
       viewport={{ once: true, amount: 0.6 }}
       transition={{ duration: 0.5 }}
     >
-      <span className="section-icon">{icon}</span>
+      <Icon className="section-icon" name={icon} size={52} />
       <div>
         <h2 className="section-title font-display">{title}</h2>
         {subtitle && <p className="section-subtitle font-hand">{subtitle}</p>}

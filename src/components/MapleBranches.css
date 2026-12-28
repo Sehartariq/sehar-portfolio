@@ -48,6 +48,15 @@
   left: 0;
 }
 
+.maple-sway {
+  animation: mapleSway ease-in-out infinite alternate;
+}
+
+@keyframes mapleSway {
+  from { transform: rotate(-5deg); }
+  to { transform: rotate(6deg); }
+}
+
 @media (min-width: 1320px) {
   .maple-side {
     display: block;

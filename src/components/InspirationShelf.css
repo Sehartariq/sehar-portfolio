@@ -15,17 +15,17 @@
 .shelf-item {
   padding: 20px 18px;
   text-align: center;
-  transition: transform 0.25s ease;
+  transition: translate 0.25s ease, rotate 0.25s ease;
 }
 
 .shelf-item:hover {
-  transform: translateY(-4px) rotate(0.6deg);
+  translate: 0 -4px;
+  rotate: 0.6deg;
 }
 
 .shelf-icon {
-  font-size: 26px;
   display: block;
-  margin-bottom: 10px;
+  margin: 0 auto 10px;
 }
 
 .shelf-title {

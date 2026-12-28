@@ -1,12 +1,13 @@
 import { motion } from "framer-motion";
 import SectionHeading from "./SectionHeading";
+import Icon from "./Icon";
 import { art } from "../data/content";
 import "./ArtCorner.css";
 
 export default function ArtCorner() {
   return (
     <section className="art-corner" id="art">
-      <SectionHeading icon="🎨" title="My Art Corner" subtitle="the non-technical side of me" />
+      <SectionHeading icon="palette" title="My Art Corner" subtitle="the non-technical side of me" />
 
       <motion.div
         className="art-panel panel"
@@ -20,7 +21,7 @@ export default function ArtCorner() {
             <img src={art.doodle.image} alt={art.doodle.caption} className="art-doodle-img" />
           ) : (
             <div className="art-doodle-placeholder">
-              <span>🖍️</span>
+              <Icon name="pencil" size={36} />
               <p>drop today's doodle at /public/doodle-of-the-day.jpg</p>
             </div>
           )}
@@ -34,7 +35,7 @@ export default function ArtCorner() {
             Instagram.
           </p>
           <a className="btn btn-primary" href={art.instagram} target="_blank" rel="noreferrer">
-            📷 See more on Instagram
+            <Icon name="camera" size={26} /> See more on Instagram
           </a>
         </div>
       </motion.div>

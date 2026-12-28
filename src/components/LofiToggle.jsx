@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { music } from "../data/content";
+import Icon from "./Icon";
 import "./LofiToggle.css";
 
 export default function LofiToggle() {
@@ -26,7 +27,7 @@ export default function LofiToggle() {
         aria-label={playing ? "Pause lofi music" : "Play lofi music"}
         title={playing ? "Pause lofi music" : "Play a little lofi"}
       >
-        {playing ? "🎶" : "🎵"}
+        <Icon name="note" size={24} />
       </button>
     </div>
   );

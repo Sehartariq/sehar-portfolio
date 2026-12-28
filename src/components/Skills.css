@@ -14,6 +14,13 @@
 
 .skill-card {
   padding: 24px 24px;
+  transition: translate 0.25s ease, rotate 0.25s ease, box-shadow 0.25s ease;
+}
+
+.skill-card:hover {
+  translate: 0 -4px;
+  rotate: -0.4deg;
+  box-shadow: 0 14px 30px rgba(122, 96, 51, 0.14);
 }
 
 .skill-card-head {
@@ -23,31 +30,27 @@
   margin-bottom: 16px;
 }
 
-.skill-icon {
-  font-size: 22px;
-}
-
 .skill-card-head h3 {
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 600;
   margin: 0;
   color: var(--sage-dark);
 }
 
 .skill-items {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 16px;
 }
 
-.skill-chip {
-  transition: background-color 0.2s ease, border-color 0.2s ease;
+.skill-items li {
+  padding: 8px 0;
+  border-top: 1.5px dashed var(--border-soft);
 }
 
-.skill-chip:hover {
-  background: var(--gold);
-  color: #3a2f1c;
-  border-color: var(--gold);
+.skill-items li:last-child {
+  padding-bottom: 0;
 }
 
 @media (max-width: 860px) {

@@ -42,20 +42,17 @@
   display: flex;
   align-items: center;
   gap: 16px;
-  transition: background-color 0.2s ease;
+  transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
 .contact-link:hover {
   background: var(--btn);
+  transform: translateY(-2px);
 }
 
 .contact-link:hover .contact-link-label,
 .contact-link:hover .contact-link-value {
   color: var(--on-btn);
-}
-
-.contact-link-icon {
-  font-size: 22px;
 }
 
 .contact-link-text {

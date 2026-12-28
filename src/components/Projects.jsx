@@ -1,14 +1,14 @@
 import { motion } from "framer-motion";
 import SectionHeading from "./SectionHeading";
+import Icon from "./Icon";
+import DemoVideo from "./DemoVideo";
 import { projects } from "../data/content";
 import "./Projects.css";
-
-const ICONS = ["🩺", "💗", "⏱️"];
 
 export default function Projects() {
   return (
     <section className="projects" id="projects">
-      <SectionHeading icon="🗺️" title="Projects" subtitle="a few things I've built & studied" />
+      <SectionHeading icon="map" title="Projects" subtitle="a few things I've built & studied" />
 
       <div className="projects-list">
         {projects.map((p, i) => (
@@ -20,28 +20,20 @@ export default function Projects() {
             viewport={{ once: true, amount: 0.25 }}
             transition={{ duration: 0.55, delay: (i % 2) * 0.1 }}
           >
-            <div className="project-visual">
+            <figure className="project-photo">
               {p.video ? (
-                <video
-                  className="project-media"
-                  src={p.video}
-                  poster={p.image || undefined}
-                  controls
-                  playsInline
-                />
+                <DemoVideo src={p.video} poster={p.image} name={p.name} />
               ) : p.image ? (
-                <img className="project-media" src={p.image} alt={p.name} />
+                <img src={p.image} alt={p.name} />
               ) : (
-                <>
-                  <span className="project-emoji">{ICONS[i % ICONS.length]}</span>
-                  <span className="project-codename font-hand">{p.codename}</span>
-                </>
+                <Icon name={p.icon} size={72} />
               )}
-            </div>
+              {p.caption && <figcaption className="font-hand">{p.caption}</figcaption>}
+            </figure>
 
             <div className="project-content">
               <p className="project-meta">
-                {p.date} · {p.location}
+                <Icon name={p.icon} size={28} /> {p.date} · {p.location}
               </p>
               <h3 className="project-name font-display">{p.name}</h3>
               <p className="project-blurb">{p.blurb}</p>
@@ -50,13 +42,9 @@ export default function Projects() {
                   <li key={pt}>{pt}</li>
                 ))}
               </ul>
-              <div className="project-stack">
-                {p.stack.map((s) => (
-                  <span className="chip stack-chip" key={s}>
-                    {s}
-                  </span>
-                ))}
-              </div>
+              <p className="project-stack">
+                <span className="font-hand">made with</span> {p.stack.join(", ")}
+              </p>
               <a
                 className="btn btn-ghost project-link"
                 href={p.link}

@@ -1,19 +1,20 @@
 import { motion } from "framer-motion";
 import SectionHeading from "./SectionHeading";
+import Icon from "./Icon";
 import { profile } from "../data/content";
 import "./Contact.css";
 
 const LINKS = [
-  { label: "Email", icon: "✉️", value: profile.email, href: `mailto:${profile.email}` },
-  { label: "GitHub", icon: "🐙", value: "github.com/Sehartariq", href: profile.github },
-  { label: "LinkedIn", icon: "💼", value: "linkedin.com/in/sehar-tariq", href: profile.linkedin },
-  { label: "Phone", icon: "📞", value: profile.phone, href: `tel:${profile.phone.replace(/\s/g, "")}` },
+  { label: "Email", icon: "envelope", value: profile.email, href: `mailto:${profile.email}` },
+  { label: "GitHub", icon: "cat", value: "github.com/Sehartariq", href: profile.github },
+  { label: "LinkedIn", icon: "briefcase", value: "linkedin.com/in/sehar-tariq", href: profile.linkedin },
+  { label: "Phone", icon: "phone", value: profile.phone, href: `tel:${profile.phone.replace(/\s/g, "")}` },
 ];
 
 export default function Contact() {
   return (
     <section className="contact" id="contact">
-      <SectionHeading icon="🏡" title="Say Hello" subtitle="my door's always open" />
+      <SectionHeading icon="cottage" title="Say Hello" subtitle="my door's always open" />
 
       <motion.div
         className="contact-panel panel"
@@ -39,7 +40,7 @@ export default function Contact() {
               target={l.href.startsWith("http") ? "_blank" : undefined}
               rel="noreferrer"
             >
-              <span className="contact-link-icon">{l.icon}</span>
+              <Icon name={l.icon} size={34} />
               <span className="contact-link-text">
                 <span className="contact-link-label">{l.label}</span>
                 <span className="contact-link-value">{l.value}</span>

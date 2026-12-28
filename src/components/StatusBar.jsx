@@ -1,5 +1,6 @@
 import { useState } from "react";
 import ThemeToggle from "./ThemeToggle";
+import Icon from "./Icon";
 import "./StatusBar.css";
 
 const LINKS = [
@@ -20,7 +21,7 @@ export default function StatusBar() {
   return (
     <header className="status-bar">
       <button className="status-left" onClick={() => scrollTo("hero")} aria-label="Sehar Tariq, back to top">
-        <span className="status-leaf">🌿</span>
+        <Icon name="sprig" size={26} />
         <span className="status-name font-display">Sehar Tariq</span>
       </button>
 

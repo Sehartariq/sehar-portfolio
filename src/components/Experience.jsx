@@ -1,12 +1,13 @@
 import { motion } from "framer-motion";
 import SectionHeading from "./SectionHeading";
+import Icon from "./Icon";
 import { experience, education, activities, languages } from "../data/content";
 import "./Experience.css";
 
 export default function Experience() {
   return (
     <section className="experience" id="experience">
-      <SectionHeading icon="🧵" title="My Journey" subtitle="where I've been & what I've learned" />
+      <SectionHeading icon="spool" title="My Journey" subtitle="where I've been & what I've learned" />
 
       <div className="exp-grid">
         <div className="exp-col">
@@ -63,7 +64,7 @@ export default function Experience() {
             viewport={{ once: true, amount: 0.4 }}
             transition={{ duration: 0.5 }}
           >
-            <span className="course-pointer-icon">🎓</span>
+            <Icon name="cap" size={32} />
             <span>
               <span className="course-pointer-title font-display">Courses & Certificates</span>
               <span className="course-pointer-sub">see the actual certificates ↑</span>
@@ -83,9 +84,9 @@ export default function Experience() {
             transition={{ duration: 0.5 }}
           >
             {activities.map((a) => (
-              <li key={a}>{a}</li>
+              <li key={a}><Icon name="daisy" size={22} />{a}</li>
             ))}
-            <li className="lang-line">{languages.join(" · ")}</li>
+            <li className="lang-line"><Icon name="speech" size={22} />{languages.join(" · ")}</li>
           </motion.ul>
         </div>
       </div>

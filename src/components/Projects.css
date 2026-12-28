@@ -14,42 +14,114 @@
 
 .project-card {
   display: grid;
-  grid-template-columns: 210px 1fr;
-  overflow: hidden;
-}
-
-.project-visual {
-  position: relative;
-  background: linear-gradient(160deg, rgba(124, 148, 115, 0.16), rgba(217, 138, 138, 0.16));
-  border-right: 1.5px solid var(--border-soft);
-  display: flex;
-  flex-direction: column;
+  grid-template-columns: minmax(0, 9fr) minmax(0, 10fr);
   align-items: center;
-  justify-content: center;
-  gap: 12px;
-  padding: 24px;
+  gap: 40px;
+  padding: 40px;
+  transition: box-shadow 0.3s ease, translate 0.3s ease, rotate 0.3s ease;
 }
 
-.project-emoji {
-  font-size: 46px;
+.project-card:hover {
+  translate: 0 -3px;
+  box-shadow: 0 16px 34px rgba(122, 96, 51, 0.16);
 }
 
-.project-media {
-  width: 100%;
-  height: 100%;
-  min-height: 180px;
-  object-fit: cover;
-  border-radius: 14px;
+.project-card:nth-child(even) .project-photo {
+  order: 1;
+  rotate: 1.4deg;
 }
 
-.project-codename {
-  font-size: 22px;
-  color: var(--sage-dark);
+/* a photo print, held on with two bits of tape */
+.project-photo {
+  position: relative;
+  margin: 0;
+  padding: 12px 12px 8px;
+  background: var(--photo);
+  border-radius: 3px;
+  box-shadow: 0 10px 24px rgba(74, 63, 51, 0.18);
+  rotate: -1.4deg;
   text-align: center;
 }
 
-.project-content {
-  padding: 28px 32px;
+.project-photo::before,
+.project-photo::after {
+  content: "";
+  position: absolute;
+  top: -12px;
+  width: 72px;
+  height: 24px;
+  background: var(--tape);
+}
+
+.project-photo::before {
+  left: -16px;
+  rotate: -32deg;
+}
+
+.project-photo::after {
+  right: -16px;
+  rotate: 32deg;
+}
+
+.project-photo video,
+.project-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 2px;
+}
+
+.demo-video {
+  position: relative;
+}
+
+.demo-play {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.demo-play svg {
+  box-sizing: content-box;
+  padding: 14px;
+  border-radius: 50%;
+  background: var(--paper);
+  fill: var(--icon-terracotta);
+  stroke: var(--icon-ink);
+  stroke-width: 2.4;
+  stroke-linejoin: round;
+  box-shadow: 0 6px 18px rgba(20, 17, 12, 0.35);
+  transition: translate 0.25s ease, rotate 0.25s ease, box-shadow 0.25s ease;
+}
+
+.demo-play:hover svg {
+  transform: scale(1.08);
+  box-shadow: 0 8px 26px rgba(217, 164, 65, 0.6);
+}
+
+.project-photo figcaption {
+  padding: 8px 8px 4px;
+  font-size: 20px;
+  line-height: 1.2;
+  color: var(--ink);
+}
+
+.project-stack {
+  margin: 0 0 20px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.project-stack .font-hand {
+  margin-right: 4px;
+  font-size: 20px;
+  color: var(--terracotta-ink);
 }
 
 .project-meta {
@@ -85,35 +157,18 @@
   color: var(--terracotta-ink);
 }
 
-.project-stack {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 16px;
-}
-
-.stack-chip {
-  font-size: 12px;
-  color: var(--sky-ink);
-  border-color: rgba(143, 179, 199, 0.55);
-}
-
 .project-link {
   padding: 12px 20px;
   font-size: 14px;
 }
 
-@media (max-width: 720px) {
+@media (max-width: 860px) {
   .project-card {
     grid-template-columns: 1fr;
+    gap: 32px;
+    padding: 32px 24px 24px;
   }
-  .project-visual {
-    border-right: none;
-    border-bottom: 1.5px solid var(--border-soft);
-    flex-direction: row;
-    padding: 18px 24px;
-  }
-  .project-emoji {
-    font-size: 30px;
+  .project-card:nth-child(even) .project-photo {
+    order: 0;
   }
 }

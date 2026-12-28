@@ -63,6 +63,7 @@
 .guestbook-thanks-icon {
   font-size: 34px;
   display: block;
+  margin-inline: auto;
   margin-bottom: 12px;
 }
 

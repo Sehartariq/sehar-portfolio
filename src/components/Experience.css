@@ -71,16 +71,14 @@
 }
 
 .course-list li {
-  padding-left: 18px;
+  padding-left: 32px;
   position: relative;
 }
 
-.course-list li::before {
-  content: "🌼";
+.course-list li .icon {
   position: absolute;
   left: 0;
-  font-size: 12px;
-  top: 5px;
+  top: 6px;
 }
 
 .lang-line {
@@ -90,9 +88,8 @@
   color: var(--muted);
 }
 
-.course-list .lang-line::before {
-  content: "🗣️";
-  top: 14px;
+.course-list .lang-line .icon {
+  top: 18px;
 }
 
 @media (max-width: 780px) {
@@ -110,15 +107,12 @@
   padding: 16px 24px;
   text-decoration: none;
   color: var(--ink);
-  transition: box-shadow 0.2s ease;
+  transition: translate 0.2s ease, rotate 0.2s ease, box-shadow 0.2s ease;
 }
 
 .course-pointer:hover {
+  translate: 0 -2px;
   box-shadow: 0 12px 26px rgba(122, 96, 51, 0.14);
-}
-
-.course-pointer-icon {
-  font-size: 24px;
 }
 
 .course-pointer-title {
