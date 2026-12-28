@@ -57,7 +57,7 @@ function taper(line, from, to, random) {
 
 const COLOURS = ["rust", "copper", "amber", "russet", "copper", "amber", "rust", "green"];
 
-export function growBranch({ seed, limb, width, twigs, reach, leafiness, leafSize, extraLeaves }) {
+export function growBranch({ seed, limb, width, twigs, reach, leafiness, leafSize, greenLeaves }) {
   const random = seeded(seed);
   const between = (a, b) => a + (b - a) * random();
   const wood = [];
@@ -136,13 +136,13 @@ export function growBranch({ seed, limb, width, twigs, reach, leafiness, leafSiz
     sprout(main[at], heading(main, at) + dir * between(0.7, 1.4), between(5, 13), 2, 0);
   }
 
-  // A few more leaves, mostly small, on tips that are still bare. They use their
+  // A few small green leaves on tips that are still bare. They use their
   // own random numbers, so changing them never changes the shape of the wood.
   const pick = seeded(seed + 1000);
   const bare = tips.map((tip) => ({ tip, order: pick() })).sort((a, b) => a.order - b.order);
   let added = 0;
   for (const { tip: [x, y] } of bare) {
-    if (added === extraLeaves) break;
+    if (added === greenLeaves) break;
     const s = leafSize * (0.36 + pick() * 0.42);
     if (leaves.some((l) => Math.hypot(l.x - x, l.y - y) < (l.s + s) * 55)) continue;
     leaves.push({
@@ -150,7 +150,7 @@ export function growBranch({ seed, limb, width, twigs, reach, leafiness, leafSiz
       y: +y.toFixed(1),
       r: Math.round(pick() * 90 - 45),
       s: +s.toFixed(2),
-      c: COLOURS[leaves.length % COLOURS.length],
+      c: "green",
     });
     added++;
   }
