@@ -197,8 +197,6 @@ a {
 .doodle {
   position: relative;
   cursor: default;
-  text-decoration: underline dotted var(--gold);
-  text-underline-offset: 4px;
 }
 
 .doodle::after {
