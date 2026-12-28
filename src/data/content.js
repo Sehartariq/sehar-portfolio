@@ -10,18 +10,8 @@ export const profile = {
   resume: "/SeharTariq_CV.pdf",
   tagline:
     "Undergraduate AI student building applied ML & NLP systems, from a healthcare chatbot that answers from real documents to a classifier that reads vital signs. Currently looking for internships & entry-level roles in AI/ML, data science, and research.",
+  facts: "6 projects and 3 certificates so far. Graduating in 2027.",
   status: "open to work",
-};
-
-// The seed packet at the top of the page.
-export const seedPacket = {
-  title: "Sehar's garden",
-  rows: [
-    { label: "planted", value: "Sep 2023" },
-    { label: "blooms", value: "Jun 2027" },
-    { label: "projects", value: "6" },
-    { label: "certificates", value: "3" },
-  ],
 };
 
 export const skills = [

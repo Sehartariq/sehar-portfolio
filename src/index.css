@@ -30,12 +30,6 @@
   --note-window: #fbf1dc;
   --note-line: #cdb48a;
   --note-accent: #8a4b2a;
-  --note-shadow: rgba(122, 96, 51, 0.24);
-  --plate-petal: #e3a93b;
-  --plate-petal-back: #c47f2c;
-  --plate-seed: #5b3d29;
-  --plate-leaf: #8ba07c;
-  --plate-stem: #66805c;
   --photo: #fffefb;
   --tape: rgba(226, 190, 120, 0.6);
 
@@ -258,12 +252,6 @@ a {
   --note-window: #7a6450;
   --note-line: #8d7660;
   --note-accent: #ffcda8;
-  --note-shadow: rgba(0, 0, 0, 0.3);
-  --plate-petal: #dba544;
-  --plate-petal-back: #b57830;
-  --plate-seed: #3d2a1e;
-  --plate-leaf: #93a883;
-  --plate-stem: #6c8460;
   --photo: #35324a;
   --tape: rgba(200, 165, 100, 0.45);
 
