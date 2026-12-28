@@ -19,7 +19,7 @@ export const seedPacket = {
   rows: [
     { label: "planted", value: "Sep 2023" },
     { label: "blooms", value: "Jun 2027" },
-    { label: "projects with demos", value: "3" },
+    { label: "projects", value: "6" },
     { label: "certificates", value: "3" },
   ],
 };
