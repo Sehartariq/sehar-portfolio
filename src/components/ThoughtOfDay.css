@@ -11,7 +11,6 @@
 .thought-note {
   position: relative;
   background: var(--note-bg);
-  backdrop-filter: blur(3px);
   border: 1.5px solid var(--note-line);
   border-radius: 4px;
   padding: 30px 30px 26px;
@@ -59,4 +58,25 @@
 .thought-shuffle:hover {
   background: var(--note-window);
   border-style: solid;
+}
+
+/* at night the card is a sheet of old parchment with dark ink on it */
+[data-theme="dark"] .thought-note {
+  --ink: #3d2a18;
+  --icon-ink: #3d2a18;
+  --icon-red: #a24d2c;
+  --icon-terracotta: #b9683f;
+  isolation: isolate;
+  background: none;
+  border-color: transparent;
+  box-shadow: none;
+}
+
+[data-theme="dark"] .thought-note::before {
+  content: "";
+  position: absolute;
+  inset: -10px;
+  z-index: -1;
+  background: url("../assets/parchment.webp") center / 100% 100% no-repeat;
+  filter: drop-shadow(0 12px 18px rgba(0, 0, 0, 0.45));
 }
