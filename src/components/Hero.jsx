@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { profile } from "../data/content";
+import { profile, stats } from "../data/content";
 import Icon from "./Icon";
 import { CardBranch } from "./MapleBranches";
 import "./Hero.css";
@@ -42,15 +42,6 @@ export default function Hero() {
             {profile.tagline}
           </motion.p>
 
-          <motion.p
-            className="hero-facts"
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ delay: 0.5, duration: 0.6 }}
-          >
-            {profile.facts}
-          </motion.p>
-
           <motion.div
             className="hero-actions"
             initial={{ opacity: 0, y: 10 }}
@@ -65,6 +56,20 @@ export default function Hero() {
             </a>
           </motion.div>
 
+          <div className="hero-stats">
+            {stats.map((s, i) => (
+              <motion.div
+                className="hero-stat"
+                key={s.label}
+                initial={{ opacity: 0, y: 14 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.7 + i * 0.08, duration: 0.4 }}
+              >
+                <div className="hero-stat-value font-display">{s.value}</div>
+                <div className="hero-stat-label">{s.label}</div>
+              </motion.div>
+            ))}
+          </div>
         </div>
       </div>
 

@@ -10,9 +10,14 @@ export const profile = {
   resume: "/SeharTariq_CV.pdf",
   tagline:
     "Undergraduate AI student building applied ML & NLP systems, from a healthcare chatbot that answers from real documents to a classifier that reads vital signs. Currently looking for internships & entry-level roles in AI/ML, data science, and research.",
-  facts: "6 projects and 3 certificates so far. Graduating in 2027.",
   status: "open to work",
 };
+
+export const stats = [
+  { label: "Projects Shipped", value: "06" },
+  { label: "Certificates Earned", value: "03" },
+  { label: "Grad Year", value: "2027" },
+];
 
 export const skills = [
   {

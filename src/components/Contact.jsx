@@ -24,7 +24,7 @@ export default function Contact() {
         transition={{ duration: 0.6 }}
       >
         <h3 className="contact-headline font-display">
-          Looking for an AI intern who also draws?
+          Looking for an AI intern?
         </h3>
         <p className="contact-sub">
           Open to AI/ML internships, research collaborations, and entry-level

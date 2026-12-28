@@ -27,7 +27,7 @@ function makeLeaf(width, height, anywhere) {
     x: rand(-0.05, 1.05) * width,
     y: anywhere ? rand(-0.1, 1) * height : rand(-120, -40),
     near,
-    scale: 0.2 + near * 0.27,
+    scale: (0.2 + near * 0.27) * (Math.random() < 0.45 ? rand(0.45, 0.7) : 1),
     fall: 34 + near * 34,
     color,
     fold: folded ? rand(0.5, 1.15) : rand(0.08, 0.35),
