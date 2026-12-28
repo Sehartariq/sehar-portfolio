@@ -11,6 +11,7 @@
 .thought-note {
   position: relative;
   background: var(--note-bg);
+  backdrop-filter: blur(3px);
   border: 1.5px solid var(--note-line);
   border-radius: 4px;
   padding: 30px 30px 26px;

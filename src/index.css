@@ -250,10 +250,10 @@ a {
 
   --cream-translucent: rgba(23, 22, 34, 0.82);
   --glow: 0 6px 34px rgba(240, 192, 92, 0.28);
-  --note-bg: #4a3556;
-  --note-window: #5d456b;
-  --note-line: #7d628c;
-  --note-accent: #f5cf8e;
+  --note-bg: rgba(190, 128, 38, 0.52);
+  --note-window: rgba(240, 192, 92, 0.18);
+  --note-line: rgba(240, 192, 92, 0.38);
+  --note-accent: #ffdc96;
   --photo: #35324a;
   --tape: rgba(200, 165, 100, 0.45);
 
